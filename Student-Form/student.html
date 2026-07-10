@@ -1,0 +1,56 @@
+<html>
+<head>
+    <title>Student List Form</title>
+    <script src="script.js"></script>
+</head>
+<body>
+
+<center>
+<fieldset style="width: 400px;">
+    <legend align="center">Student Information Form</legend>
+    <br>
+
+    <form onsubmit="addStudent(); return false;">
+        <table>
+            <tr>
+                <td>Student Name:</td>
+                <td><input type="text" id="name" required></td>
+            </tr>
+            <tr>
+                <td>Roll Number:</td>
+                <td><input type="text" id="roll" required></td>
+            </tr>
+            <tr>
+                <td>Department:</td>
+                <td><input type="text" id="dept" required></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td>
+                    <button type="submit">Add Student</button>
+                </td>
+            </tr>
+        </table>
+    </form>
+</fieldset>
+
+<br><br>
+
+<h3>Registered Student List</h3>
+<table border="5" style="width: 600px; text-align: center; border-collapse: collapse;">
+    <thead>
+        <tr style="background-color: #8ad0ff;">
+            <th>Serial</th>
+            <th>Name</th>
+            <th>Roll</th>
+            <th>Department</th>
+        </tr>
+    </thead>
+    
+    <tbody id="tableBody">
+        </tbody>
+</table>
+</center>
+
+</body>
+</html>
