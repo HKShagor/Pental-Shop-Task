@@ -1,0 +1,66 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+h1 {
+    color: darkblue;
+    text-align: center;
+}
+
+table {
+    border-collapse: collapse;
+    width: 60%;
+    margin: 0 auto; 
+}
+
+table, th, td {
+    border: 1px solid black;
+}
+
+th {
+    background-color: darkblue;
+    color: white;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+}
+
+.contact-box {
+    background-color: #c2eed1;
+    width: 420px;
+    padding: 20px;
+    border-radius: 20px;
+    margin: 20px auto 0 auto; 
+}
+
+.contact-box h2 {
+    text-align: center;
+    margin-top: 0;
+}
+
+.form-row {
+    margin-bottom: 15px;
+    text-align: left; 
+}
+
+label {
+    width: 70px;
+    display: inline-block;
+}
+
+input, textarea {
+    width: 300px;
+    padding: 8px;
+    vertical-align: middle;
+}
+
+
+input[type="submit"] {
+    width: 100px;
+    cursor: pointer;
+    display: block;
+    margin: 10px auto 0 auto;
+}
