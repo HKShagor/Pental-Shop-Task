@@ -1,4 +1,4 @@
-let serialCount = 0; // Protibar student add hole eita 1 kore barbe
+let serialCount = 0; 
 
 function addStudent() {
     let inputName = document.getElementById("name").value;
